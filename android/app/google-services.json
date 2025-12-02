@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1044767864666",
+    "project_id": "aplikasi-tabungan-94e44",
+    "storage_bucket": "aplikasi-tabungan-94e44.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1044767864666:android:b6b73c2419c7cbde4fa563",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCCM2gSACgJhshtRvA7FBxZgiwO60-LOV0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
